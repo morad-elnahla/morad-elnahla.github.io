@@ -1,8 +1,8 @@
-# Morad El-Nahla · AI engineering portfolio
+# Bilingual search examples
 
-[Explore the portfolio](https://morad-elnahla.github.io/) · [Search sample](https://morad-elnahla.github.io/#tix) · [Retrieval replay](https://morad-elnahla.github.io/#hospital) · [Engineering notes](https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md)
+[GitHub profile](https://github.com/morad-elnahla) · [Project notes](https://github.com/morad-elnahla/morad-elnahla/blob/main/PROJECTS.md)
 
-The portfolio runs in the browser with plain HTML, CSS and JavaScript. Open `index.html` locally or serve this directory with a static server. The demos work without API keys, external requests or accounts. Searches stay in the browser.
+This local prototype runs in the browser with plain HTML, CSS and JavaScript. Open `index.html` locally or serve this directory with a static server. The demos work without API keys, external requests or accounts. Searches stay in the browser.
 
 ## Interactive examples
 
